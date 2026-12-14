@@ -1,23 +1,47 @@
 # Longevity Life Academy | The Longevity Blueprint
 
-[Full prompts and feedback](Original-Prompts.txt) · [15 revised openings](Blueprint-Revised-Headlines.jpg) · [Meta files](lla-review/media) · [4K masters](https://github.com/gitteromri-ux/lla-blueprint-december-handover/releases/tag/masters) · [Original footage](https://github.com/gitteromri-ux/lla-blueprint-december-handover/releases/tag/assets) · [Editable layouts](SVG) · [Captions](Captions.txt)
+[Main full-scope prompt](Main-Prompt.txt) · [Additional comments to follow](Additional-Comments.txt) · [15 revised openings](Blueprint-Revised-Headlines.jpg) · [Meta files](lla-review/media) · [4K masters](https://github.com/gitteromri-ux/lla-blueprint-december-handover/releases/tag/masters) · [Original footage](https://github.com/gitteromri-ux/lla-blueprint-december-handover/releases/tag/assets) · [Editable layouts](SVG) · [Captions](Captions.txt)
 
-## Original brief
+## Main full-scope prompt
 
-     1	I need you to help me with longevity life academy
-     2	
-     3	Inwant to create based upon these exact type of reels like https://gitteromri-ux.github.io/french-atelier-december-ads/?v=Classroom33B&utm_source=perplexity
-     4	
-     5	Same longebity tules apply as all our previous banners we did on headline clarity. Premium design, no ai fonts or marks ormpills etc. Only gorgeous sharp on point footage. 
-     6	
-     7	Im french atelier soome of the reeld here are too long and not authrntic. These wierd ai french narrorqtpr conversations womt do well woth viewers on meta.
-     8	
-     9	
-    10	I need u to create the same types of 33 ads but for best  our dec lingevity life academy blueprint course offer (u must know it by heart by now). For our ecomm campaign. On BRAND AND PREMIUM and great for our campaign. U dont havr to cr3ate 33 ads . Im happy with 15 but across ugcs, reels, thr banners etc. 
-    11	
-    12	Not bazaar hardsale. CLEAR HEADERS
-    13	
-    14
+I need you to help me with longevity life academy
+
+Inwant to create based upon these exact type of reels like https://gitteromri-ux.github.io/french-atelier-december-ads/?v=Classroom33B&utm_source=perplexity
+
+Same longebity tules apply as all our previous banners we did on headline clarity. Premium design, no ai fonts or marks ormpills etc. Only gorgeous sharp on point footage. 
+
+Im french atelier soome of the reeld here are too long and not authrntic. These wierd ai french narrorqtpr conversations womt do well woth viewers on meta.
+
+
+I need u to create the same types of 33 ads but for best  our dec lingevity life academy blueprint course offer (u must know it by heart by now). For our ecomm campaign. On BRAND AND PREMIUM and great for our campaign. U dont havr to cr3ate 33 ads . Im happy with 15 but across ugcs, reels, thr banners etc. 
+
+Not bazaar hardsale. CLEAR HEADERS
+
+## Additional comments to follow
+
+1. [gita-design](https://www.perplexity.ai/computer/skills?skillId=1eb1665e-51ea-4221-841e-f17a47cde575)
+
+2. Best example of something we did that i like is pqrticlrs bamner and its only one that sella
+
+3. French atelier is another design reference also.
+
+4. Only ultrq 4k footage and realistic instagram worthy
+
+5. Its fine if its gorgeous. Look at my supplements banner also. Understand . Look at pqrticles footage dna helix quality
+
+6. [viral-design-director](https://www.perplexity.ai/computer/skills?skillId=3a82b8d4-3d4e-4283-bc05-646b5e250926)
+[gita-design](https://www.perplexity.ai/computer/skills?skillId=1eb1665e-51ea-4221-841e-f17a47cde575)
+Dont use julie and courtney
+
+7. Work fasterrrrrrr i need full scoʻpe
+
+8. I don't approve your messaging. Nobody's going to understand what this is about, a longevity course. It doesn't focus on the highest motivators, uh, for people with, like, uh, bold power. Um, it's not clear, um, I don't. Approve these sentences.
+
+9. Number 1 change on the headlines. Number 2, give me all the files.
+
+10. NO ZIP. ONE LIMNK HANDOVER WITH EVERY THING. SO WQE NEVER NEED TO TALK TO YOU AGAIN IN OUR LIVES. RIGJHT NOW
+
+11. ADD MY FIRST PROMMPTS U GOT IN FULL
 
 ## Revised campaign
 
